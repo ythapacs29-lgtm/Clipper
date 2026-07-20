@@ -13,3 +13,29 @@ Processing full 90-minute soccer broadcasts to create manual highlights is time-
 * 👁️ **OpenCV Motion Analytics:** Scans video frames for rapid optical motion spikes (e.g., goal celebrations, rapid camera panning).
 * ✂️ **Automatic Video Clipping:** Extracts and concatenates multi-modal match events into a continuous `.mp4` highlight reel using `moviepy`.
 * 💻 **Streamlit Dashboard:** Interactive, lightweight UI to upload video, tune detection parameters, and preview generated highlights.
+
+  ## 🏗️ System Architecture
+  ## 🛠️ Tech Stack
+
+* **Language:** Python 3.10+
+* **Frontend / UI:** Streamlit
+* **Computer Vision:** OpenCV (`opencv-python-headless`)
+* **Audio & Speech Recognition:** OpenAI Whisper, Librosa
+* **Video Editing Pipeline:** MoviePy, NumPy
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+* Python 3.10 or higher
+* [FFmpeg](https://ffmpeg.org/) installed on your system path (required for video processing)
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/your-username/fifa-highlight-generator.git](https://github.com/your-username/fifa-highlight-generator.git)
+   cd fifa-highlight-generator
+
+
